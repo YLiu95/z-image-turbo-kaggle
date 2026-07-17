@@ -1,0 +1,10 @@
+# Do not install or replace Kaggle's CUDA-enabled torch build.
+diffusers==0.38.0
+transformers==5.8.0
+accelerate==1.13.0
+bitsandbytes==0.49.2
+huggingface-hub==1.11.0
+safetensors==0.8.0
+Pillow==11.3.0
+tqdm==4.67.3
+psutil==5.9.5
